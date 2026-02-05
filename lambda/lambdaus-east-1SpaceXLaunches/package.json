@@ -5,7 +5,7 @@
   "dependencies": {
     "ask-sdk-core": "2.7.0",
     "ask-sdk-model": "1.18.0",
-    "aws-sdk": "2.507.0",
+    "aws-sdk": "2.1693.0",
     "cross-fetch": "^3.0.4",
     "https": "^1.0.0",
     "request": "^2.88.0"
